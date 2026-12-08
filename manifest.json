@@ -1,0 +1,59 @@
+{
+  "id": "./index.html",
+  "name": "SuperMart - Control de Gasto Familiar",
+  "short_name": "SuperMart",
+  "description": "Control de gasto familiar en supermercados, listas por pasillos, escáner de tickets y tarjetas de fidelización. medbasha",
+  "version": "3.5.6",
+  "lang": "es",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#6F4E37",
+  "theme_color": "#6F4E37",
+  "categories": [
+    "shopping",
+    "finance",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icon-152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "prefer_related_applications": false
+}
